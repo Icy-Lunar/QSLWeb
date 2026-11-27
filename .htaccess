@@ -1,0 +1,11 @@
+Options -Indexes -MultiViews
+
+<FilesMatch "(?i)(?:^\.|\.(?:bak|conf|dist|example|ini|log|md|sql|ya?ml)$)">
+    Require all denied
+</FilesMatch>
+
+RewriteEngine On
+RewriteRule (^|/)\. - [R=404,L]
+RewriteRule ^(?:app|config|database|docker|storage|tools)(?:/|$) - [R=404,L,NC]
+RewriteRule \.(?:bak|conf|dist|example|ini|log|md|sql|ya?ml)$ - [R=404,L,NC]
+

@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+.idea
+.vscode
+storage/
+database/
+tools/
+*.log
+README.md
+OPERATIONS.md
+SECURITY_HARDENING.md

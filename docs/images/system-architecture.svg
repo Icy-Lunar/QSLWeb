@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="500" viewBox="0 0 1200 500" role="img" aria-labelledby="title desc">
+  <title id="title">QSLWeb system architecture</title>
+  <desc id="desc">Chinese and English visitors and administrators use the PHP application, backed by MySQL and an SMTP queue.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091217"/><stop offset="1" stop-color="#13242a"/></linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#17262b"/><stop offset="1" stop-color="#101b20"/></linearGradient>
+    <filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#000" flood-opacity=".28"/></filter>
+    <style>.h{font:700 28px system-ui,sans-serif;fill:#eef6f7}.s{font:500 16px system-ui,sans-serif;fill:#9fb0b5}.m{font:700 17px ui-monospace,monospace;fill:#49e5a0;letter-spacing:1px}.line{stroke:#47636b;stroke-width:3;fill:none}.dot{fill:#39c98a}</style>
+  </defs>
+  <rect width="1200" height="500" rx="28" fill="url(#bg)"/>
+  <text x="64" y="64" class="m">QSLWEB · SYSTEM OVERVIEW</text>
+  <text x="64" y="104" class="s">当前仅支持中文与英文 · Chinese and English only</text>
+  <path class="line" d="M290 245H420M780 245H910M600 334V390"/>
+  <circle class="dot" cx="355" cy="245" r="6"/><circle class="dot" cx="845" cy="245" r="6"/><circle class="dot" cx="600" cy="362" r="6"/>
+  <g filter="url(#shadow)"><rect x="54" y="160" width="236" height="170" rx="18" fill="url(#card)" stroke="#31505a"/><text x="86" y="210" class="h">访客 / Visitor</text><text x="86" y="246" class="s">申请交换 · 扫码确认</text><text x="86" y="274" class="s">Exchange · QR receipt</text><text x="86" y="306" class="m">HTTPS BROWSER</text></g>
+  <g filter="url(#shadow)"><rect x="420" y="140" width="360" height="210" rx="22" fill="url(#card)" stroke="#39c98a" stroke-width="2"/><text x="462" y="200" class="h">PHP 应用 / Application</text><text x="462" y="240" class="s">公开页面 · 管理后台 · API</text><text x="462" y="270" class="s">加密 · 限速 · 审计 · 邮件队列</text><text x="462" y="312" class="m">PHP 8.5+ · NATIVE JS</text></g>
+  <g filter="url(#shadow)"><rect x="910" y="160" width="236" height="170" rx="18" fill="url(#card)" stroke="#31505a"/><text x="942" y="210" class="h">MySQL</text><text x="942" y="246" class="s">卡片 · 申请 · 状态</text><text x="942" y="274" class="s">队列 · 审计 · 限速</text><text x="942" y="306" class="m">MYSQL 8.4 LTS</text></g>
+  <g filter="url(#shadow)"><rect x="450" y="390" width="300" height="78" rx="18" fill="url(#card)" stroke="#31505a"/><text x="482" y="425" class="h" font-size="22">SMTP 通知队列</text><text x="482" y="451" class="s">Receipts · reminders · retries</text></g>
+</svg>

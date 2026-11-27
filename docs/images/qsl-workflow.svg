@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="620" viewBox="0 0 1200 620" role="img" aria-labelledby="title desc">
+  <title id="title">QSLWeb exchange workflows</title>
+  <desc id="desc">Two QSL workflows: the station sends first, or the other operator sends first and receives a return card.</desc>
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#091217"/><stop offset="1" stop-color="#10242a"/></linearGradient>
+    <style>.title{font:800 34px system-ui,sans-serif;fill:#f1f7f8}.lane{font:800 27px system-ui,sans-serif;fill:#f1f7f8}.sub{font:500 16px system-ui,sans-serif;fill:#9eb0b5}.step{font:700 17px system-ui,sans-serif;fill:#e5eef0}.num{font:800 16px ui-monospace,monospace;fill:#071411}.tag{font:700 14px ui-monospace,monospace;fill:#49e5a0;letter-spacing:1px}.connector{stroke:#486069;stroke-width:3;fill:none}</style>
+  </defs>
+  <rect width="1200" height="620" rx="28" fill="url(#bg2)"/>
+  <text x="60" y="66" class="tag">PAPER QSL WORKFLOWS</text><text x="60" y="112" class="title">两条流程，一张总看板</text><text x="60" y="142" class="sub">Two workflows, one unified dashboard</text>
+  <g><rect x="54" y="190" width="1092" height="160" rx="22" fill="#132328" stroke="#39c98a"/><text x="82" y="232" class="lane">我方先寄 / Station sends first</text><text x="82" y="262" class="sub">包含 Direct Mail 和 Eyeball 卡片记录</text><path class="connector" d="M252 304H396M522 304H666M792 304H936"/>
+    <g transform="translate(118 280)"><circle cx="20" cy="24" r="20" fill="#39c98a"/><text x="15" y="30" class="num">1</text><text x="52" y="30" class="step">登记卡片</text></g>
+    <g transform="translate(406 280)"><circle cx="20" cy="24" r="20" fill="#39c98a"/><text x="15" y="30" class="num">2</text><text x="52" y="30" class="step">打印二维码</text></g>
+    <g transform="translate(676 280)"><circle cx="20" cy="24" r="20" fill="#39c98a"/><text x="15" y="30" class="num">3</text><text x="52" y="30" class="step">交付卡片</text></g>
+    <g transform="translate(946 280)"><circle cx="20" cy="24" r="20" fill="#39c98a"/><text x="15" y="30" class="num">4</text><text x="52" y="30" class="step">扫码确认</text></g>
+  </g>
+  <g><rect x="54" y="386" width="1092" height="178" rx="22" fill="#132328" stroke="#39bde7"/><text x="82" y="428" class="lane">对方先寄 / Other operator sends first</text><text x="82" y="458" class="sub">申请成功后显示地址，来卡收妥后生成回卡</text><path class="connector" d="M252 514H366M492 514H606M732 514H846M972 514H1030"/>
+    <g transform="translate(92 490)"><circle cx="20" cy="24" r="20" fill="#39bde7"/><text x="15" y="30" class="num">1</text><text x="52" y="30" class="step">提交申请</text></g>
+    <g transform="translate(376 490)"><circle cx="20" cy="24" r="20" fill="#39bde7"/><text x="15" y="30" class="num">2</text><text x="52" y="30" class="step">等待来卡</text></g>
+    <g transform="translate(616 490)"><circle cx="20" cy="24" r="20" fill="#39bde7"/><text x="15" y="30" class="num">3</text><text x="52" y="30" class="step">确认收妥</text></g>
+    <g transform="translate(856 490)"><circle cx="20" cy="24" r="20" fill="#39bde7"/><text x="15" y="30" class="num">4</text><text x="52" y="30" class="step">生成回卡并确认</text></g>
+  </g>
+</svg>
